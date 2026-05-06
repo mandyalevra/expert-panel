@@ -1,0 +1,15 @@
+anthropic
+streamlit
+python-dotenv
+pdfplumber
+chromadb
+sentence-transformers
+httpx
+tenacity
+pandas
+spacy<3.8
+fastapi
+uvicorn[standard]
+sse-starlette
+python-multipart
+python-docx

@@ -1,0 +1,23 @@
+CRITICAL MINERAL SUPPLY CHAIN BRIEFING
+Office of Strategic Resources — May 2026
+
+EXECUTIVE SUMMARY
+The United States imports 100 percent of 12 of the 50 minerals identified as critical by the U.S. Geological Survey in its 2022 list. Among these, gallium, germanium, graphite, and rare earth elements pose the most immediate supply risk because Chinese producers control more than 70 percent of global processing capacity for each. This briefing summarizes current vulnerabilities, ongoing mitigation programs, and the projected timeline to reduce single-source dependency below 50 percent by 2030.
+
+CHINESE PROCESSING CONCENTRATION
+Recent industry surveys estimate that China refines approximately 87 percent of global rare earth oxides, 95 percent of natural graphite for battery anodes, and roughly 98 percent of gallium and 60 percent of germanium. These ratios are largely the result of two decades of state-subsidized capacity buildouts coupled with comparatively lax environmental enforcement that lowered effective production costs by 30 to 45 percent relative to Western producers between 2005 and 2020.
+
+CHOKEPOINTS AND TECHNICAL BARRIERS
+Building Western processing capacity is constrained by three concrete chokepoints. First, solvent-extraction trains for separating heavy rare earths require 50 to 100 sequential mixer-settler stages and consume large volumes of concentrated acids. Second, processing generates radioactive monazite tailings that must be managed under NRC and equivalent foreign frameworks; permitting alone has historically taken 4 to 7 years. Third, fewer than 200 chemical engineers globally are estimated to have hands-on experience in commercial heavy rare earth separation outside of China.
+
+PROGRAMS UNDERWAY
+Three federal authorities are funding mitigation. The Defense Production Act Title III has obligated approximately 439 million dollars for rare earth and graphite processing through fiscal 2025. The CHIPS and Science Act of 2022 authorized 2 billion dollars across the Department of Energy and Department of Defense for upstream critical mineral activities. The Inflation Reduction Act provides production tax credits worth 10 percent of operating expenses for qualifying domestic processors. Notable awardees include MP Materials in Mountain Pass, California, Lynas Rare Earths for a Texas separations facility, and Energy Fuels Inc. for a uranium-rare earth co-product project in Utah.
+
+COSTS AND TIMELINE
+Industry consultants estimate that establishing fully integrated mining-to-magnet capacity outside China for the 8,000 metric tonnes per year of NdFeB-grade material consumed annually by the U.S. defense and clean energy sectors will require 3.5 to 5 billion dollars in capital and 7 to 9 years from groundbreaking to qualified output. Existing announcements would cover roughly 35 percent of that demand by 2028 if all projects deliver on stated schedules; historical execution rates for first-of-a-kind chemical processing facilities suggest realistic delivery closer to 50 percent of stated capacity within the same window.
+
+GEOPOLITICAL RISK ASSESSMENT
+Beijing has demonstrated willingness to use export controls as leverage. In September 2010, China cut off rare earth shipments to Japan during the Senkaku Islands dispute, triggering price spikes between 300 and 700 percent for individual oxides. In August 2023, China imposed export licensing requirements on gallium and germanium, and in October 2023 added graphite. Analysts at the Center for Strategic and International Studies estimate that a sustained six-month rare earth embargo on the United States would idle approximately 15 percent of installed wind turbine assembly capacity and slow planned F-35 production by 6 to 12 months.
+
+OPEN QUESTIONS
+Three questions remain unresolved. First, whether sintered NdFeB magnet substitution with iron-nitride or rare-earth-free alternatives can be qualified at military performance specifications within a 5-year window. Second, whether allied stockpiling under the Minerals Security Partnership can absorb a 12-month supply shock without triggering price collateral damage to commercial users. Third, whether U.S. environmental permitting can be reformed to compress monazite-tailings approvals from the current 4 to 7-year baseline to 18 to 24 months without litigation risk.

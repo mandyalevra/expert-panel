@@ -1,0 +1,49 @@
+# Used by `gcloud run deploy --source` to decide what to upload to
+# Cloud Build. Keep in sync with .dockerignore.
+
+.gcloudignore
+.dockerignore
+.git/
+.gitignore
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor + OS
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets — must never enter the build context
+.env
+.env.*
+!.env.example
+
+# Local-only data
+outputs/
+uploads/
+chroma_db/
+
+# Frontend caches (Dockerfile rebuilds from source)
+web/node_modules/
+web/dist/
+
+# Tests + fixtures
+tests/sample_interviews/
+tests/run_phase*.py
+
+# Docs
+README.md
+RUN.md
+DEPLOY.md
+*.md
+
+# Claude Code worktree state
+.claude/

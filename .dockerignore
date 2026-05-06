@@ -1,0 +1,48 @@
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git + editor
+.git/
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets — must never enter the image
+.env
+.env.*
+!.env.example
+
+# Local-only outputs (sensitive or large)
+outputs/
+uploads/
+chroma_db/
+
+# Frontend build artifacts (Stage 1 builds them fresh in the image)
+web/node_modules/
+web/dist/
+
+# Test fixtures (not needed in production)
+tests/sample_interviews/
+tests/run_phase*.py
+
+# Docs and dev notes
+README.md
+RUN.md
+DEPLOY.md
+*.md
+
+# Claude Code worktree state
+.claude/
+
+# Misc
+*.log

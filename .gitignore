@@ -1,0 +1,32 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# uploaded user content — never commit
+uploads/
+tests/sample_interviews/
+
+# generated artifacts
+outputs/reports/*.md
+outputs/reports/*.json
+outputs/anonymization_maps/
+outputs/agent_failures/
+chroma_db/
+
+# frontend build + deps
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+
+# editor
+.vscode/
+.idea/
+
+# python tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
